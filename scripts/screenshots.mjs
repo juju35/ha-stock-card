@@ -146,8 +146,15 @@ const recordGif = async (browser, g, fps = 15) => {
     }
     await page.evaluate((t) => {
       // The card's transitions live in its shadow root, which document.getAnimations() does not list: without
-      // it they ran in real time and each render of a GIF caught them at a different point.
-      for (const a of [...document.getAnimations(), ...window.__card.shadowRoot.getAnimations()]) {
+      // it they ran in real time and each render of a GIF caught them at a different point. Every shadow root is
+      // walked (nested ones included); a root's getAnimations() also lists the ::before / ::after animations.
+      const all = new Set();
+      const walk = (r) => {
+        for (const a of r.getAnimations()) all.add(a);
+        for (const el of r.querySelectorAll("*")) if (el.shadowRoot) walk(el.shadowRoot);
+      };
+      walk(document);
+      for (const a of all) {
         if (!window.__born.has(a)) window.__born.set(a, window.__eventAt);
         a.pause();
         a.currentTime = Math.max(0, t - window.__born.get(a));
@@ -169,9 +176,11 @@ const recordGif = async (browser, g, fps = 15) => {
   console.log(`screenshots/${g.file}.gif${written ? "" : " (unchanged)"}`);
 };
 
-const browser = await chromium.launch(
-  process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}
-);
+// --disable-partial-raster: whole tiles are redrawn, so anti-aliased edges never depend on the frames drawn before.
+const browser = await chromium.launch({
+  args: ["--disable-partial-raster"],
+  ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}),
+});
 const shotDir = mkdtempSync(join(tmpdir(), "st-shots-"));
 for (const s of shots) {
   // A fresh page for each capture: the card script declares its classes and custom elements once per page.
