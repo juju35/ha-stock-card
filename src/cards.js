@@ -151,7 +151,8 @@ export class StockCard extends HTMLElement {
   _watchPill() {
     if (typeof ResizeObserver !== "function") return;
     this._pillResize ??= new ResizeObserver((entries) => {
-      const w = Math.round(entries.at(-1).contentRect.width);
+      // The exact width: a CSS breakpoint crossed by a fraction of a pixel changes the header too.
+      const w = entries.at(-1).contentRect.width;
       if (w === this._pillWidth) return;
       this._pillWidth = w;
       cancelAnimationFrame(this._pillFrame);
