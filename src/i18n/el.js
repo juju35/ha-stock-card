@@ -55,6 +55,7 @@ export default {
   no_rate: "καμία ισοτιμία προς {to}",
   language: "Γλώσσα",
   lang_auto: "Αυτόματη",
+  animations: "Κινούμενα σχέδια",
   illustration: "Κινούμενη εικονογράφηση",
   illustration_theme: "Θέμα εικονογράφησης",
   theme_auto: "Αυτόματο (ακολουθεί το θέμα)",

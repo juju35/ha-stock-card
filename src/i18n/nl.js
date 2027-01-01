@@ -55,6 +55,7 @@ export default {
   no_rate: "geen koers naar {to}",
   language: "Taal",
   lang_auto: "Automatisch",
+  animations: "Animaties",
   illustration: "Geanimeerde illustratie",
   illustration_theme: "Thema van de illustratie",
   theme_auto: "Automatisch (volgt het thema)",

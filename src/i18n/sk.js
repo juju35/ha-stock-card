@@ -56,6 +56,7 @@ export default {
   no_rate: "žiadny kurz na {to}",
   language: "Jazyk",
   lang_auto: "Automaticky",
+  animations: "Animácie",
   illustration: "Animovaná ilustrácia",
   illustration_theme: "Téma ilustrácie",
   theme_auto: "Automaticky (podľa témy)",

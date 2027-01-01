@@ -55,6 +55,7 @@ export default {
   no_rate: "sin tipo a {to}",
   language: "Idioma",
   lang_auto: "Automático",
+  animations: "Animaciones",
   illustration: "Ilustración animada",
   illustration_theme: "Tema de la ilustración",
   theme_auto: "Automático (sigue el tema)",
