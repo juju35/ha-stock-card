@@ -161,6 +161,7 @@ zoom: true
 | `entities[].purchase_price` | both | — | Price paid per share, in the quote's currency: adds the gain to the portfolio total |
 | `title` | both | `Stocks` (translated) | Card title |
 | `illustration` | both | `true` | Animated stock-exchange header (candlesticks, ticker tape, ticker strip in the colour of the day); `false` keeps the classic header |
+| `animations` | both | `true` | The animations and the transitions: `false` stops everything that moves in this card, as the reduced motion setting of the system does for all of them |
 | `illustration_theme` | both | `auto` | Picture of the header: `auto` (follows the Home Assistant theme: night with a dark theme, day with a light theme), `day` or `night` |
 | `show_title` | both | `true` | Show the title in the header |
 | `show_subtitle` | both | `true` | Show the subtitle (number of quotes, source) under the title |

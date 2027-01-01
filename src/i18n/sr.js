@@ -56,6 +56,7 @@ export default {
   no_rate: "нема курса за {to}",
   language: "Језик",
   lang_auto: "Аутоматски",
+  animations: "Анимације",
   illustration: "Анимирана илустрација",
   illustration_theme: "Тема илустрације",
   theme_auto: "Аутоматски (прати тему)",

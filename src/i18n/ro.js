@@ -56,6 +56,7 @@ export default {
   no_rate: "niciun curs către {to}",
   language: "Limbă",
   lang_auto: "Automat",
+  animations: "Animații",
   illustration: "Ilustrație animată",
   illustration_theme: "Tema ilustrației",
   theme_auto: "Automat (urmează tema)",

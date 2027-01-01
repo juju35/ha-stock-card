@@ -57,6 +57,7 @@ export default {
   no_rate: "ni tečaja v {to}",
   language: "Jezik",
   lang_auto: "Samodejno",
+  animations: "Animacije",
   illustration: "Animirana ilustracija",
   illustration_theme: "Tema ilustracije",
   theme_auto: "Samodejno (sledi temi)",

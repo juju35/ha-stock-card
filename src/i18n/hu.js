@@ -55,6 +55,7 @@ export default {
   no_rate: "nincs árfolyam erre: {to}",
   language: "Nyelv",
   lang_auto: "Automatikus",
+  animations: "Animációk",
   illustration: "Animált illusztráció",
   illustration_theme: "Az illusztráció témája",
   theme_auto: "Automatikus (a témát követi)",

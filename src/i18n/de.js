@@ -55,6 +55,7 @@ export default {
   no_rate: "kein Kurs nach {to}",
   language: "Sprache",
   lang_auto: "Automatisch",
+  animations: "Animationen",
   illustration: "Animierte Illustration",
   illustration_theme: "Thema der Illustration",
   theme_auto: "Automatisch (folgt dem Thema)",
